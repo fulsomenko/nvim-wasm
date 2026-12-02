@@ -31,7 +31,7 @@ let
     "arm64-macos" = lib.fakeHash;
     "x86_64-macos" = lib.fakeHash;
     "arm64-linux" = lib.fakeHash;
-    "x86_64-linux" = lib.fakeHash; // TODO: pin after reproducible build
+    "x86_64-linux" = lib.fakeHash; # TODO: pin after reproducible build
   };
 
   # WASI SDK hashes per platform
